@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: ipsec_web
+Version: 0.1
+Requires-Python: >=3.6
+Requires-Dist: flask==2.0.1
+Requires-Dist: pycryptodome==3.11.0
+Requires-Dist: cryptography==36.0.0
+Requires-Dist: werkzeug==2.0.1
+Dynamic: requires-dist
+Dynamic: requires-python
